@@ -1,0 +1,22 @@
+# Secrets: never commit real API keys
+.env
+.env.local
+.env.*.local
+# Keep templates tracked
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
